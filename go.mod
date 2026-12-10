@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/grokify/gogithub v0.18.0
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/plexusone/omnillm v0.17.1
 	github.com/spf13/cobra v1.10.2
 )
